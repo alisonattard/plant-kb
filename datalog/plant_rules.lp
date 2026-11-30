@@ -57,3 +57,18 @@ beginner_plant(P) :- plant(P), requires_light(P, low_light), has_water_need(P, m
 :- flower(X), fruit(X).
 :- flower(X), leaf(X).
 :- fruit(X), leaf(X).
+:- requires_humidity(_, V), not humidity_level(V).
+:- tolerates_temperature(_, V), not temperature_tolerance(V).
+:- has_price_category(_, V), not price_category(V).
+
+has_water(P) :- has_water_need(P, _).
+has_light(P) :- requires_light(P, _).
+has_humidity(P) :- requires_humidity(P, _).
+has_temperature(P) :- tolerates_temperature(P, _).
+has_price(P) :- has_price_category(P, _).
+
+:- plant(P), not has_water(P).
+:- plant(P), not has_light(P).
+:- plant(P), not has_humidity(P).
+:- plant(P), not has_temperature(P).
+:- plant(P), not has_price(P).
