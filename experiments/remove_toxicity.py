@@ -37,7 +37,7 @@ def main():
         if not line.startswith("contains_compound(")
     )
 
-    random.seed(42)
+    random.seed(0)
     print(f"{len(toxicity)} toxicity facts, {len(safe)} safe plants")
     print("removed  mean unsafe  max unsafe")
     for share in SHARES:
