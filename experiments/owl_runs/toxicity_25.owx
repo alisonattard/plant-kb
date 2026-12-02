@@ -1,0 +1,2294 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="urn:webprotege:ontology:ce43dc3c-1f40-4f7b-9468-b06291913ad3"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="urn:webprotege:ontology:ce43dc3c-1f40-4f7b-9468-b06291913ad3">
+    <Prefix name="" IRI="urn:webprotege:ontology:ce43dc3c-1f40-4f7b-9468-b06291913ad3#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="webprotege" IRI="http://webprotege.stanford.edu/"/>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R81xADretftnczrn6M15uJ"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R85jKn2moTZDfXwScQaUir7"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R8AUWqpuUTs67KbKARndLwU"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R8UAmKXb6rYliPT3zxA8gHx"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R93dj2cdES4mMwU6gCB4LSv"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R94TtkyM33MzL08vv6xlkOf"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R9CTZMyq59o2pL3eTUn5Nb9"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R9nEavYuPUhBjxZf0ge2lPT"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RB4ipvCofAgGDYqYw0wkUDW"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RBHzZM7M9OgL2ionBHe5byW"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RBJdrvIkeJIYC0QgoaYHuHz"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RCquE6rvt1jqjrMRnTITTvg"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RCrr3nIdQ2RzA71jgnPlT2o"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RCtFqhjm0L4fLhO5vKvSVEo"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RDhwzMH9T2fzL2gkkwFGFLs"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RKhEu716ODrF5LPDSl3qnq"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RRIdIyyfQGe9TomIidPYvV"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:Rc7WJj6lQxtS7RnC4EWMZz"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RkHH64q5uGIrxGQB0swIum"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Calathea"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FrostHardyPlant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GardenPlant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:R8YCnaqR1t2LqfsrIQpuoiC"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:R9sxG6SSpaGMxMboAyfRWgC"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:RClsVqPEmj6aqf4AwwAtGJd"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:RCpC0UjxY58ZhRh679uZ9FL"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:RDVO1u4PG0B2vsaJ2T5JdTV"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:RDxbKQFGYTZD7SVy3tn3Ixn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:RY47xufPA7hbQ54qmuq2sR"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="webprotege:RlE4wIY1diC99b1arpPMf4"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#harms"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasToxic"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#partOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#budget"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasKnownPlantAllergy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#plantPrice"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#temperatureTolerance"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AloeVera"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AridClimate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Beginner"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Bright"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Consumer1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Consumer2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Consumer3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Direct"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Expert"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Flower"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Frequent"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HighHumidity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Indoor"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#JadePlant"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Leaf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Low"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MediterraneanClimate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Medium"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Moderate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Outdoor"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rare"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TemperateClimate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TropicalClimate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#calciumOxalate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#cat1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#cat2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#dog1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#dog2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#fruit"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#saponins"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#FrostHardyPlant"/>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#temperatureTolerance"/>
+                <DataOneOf>
+                    <Literal>H3</Literal>
+                    <Literal>H4</Literal>
+                    <Literal>H5</Literal>
+                    <Literal>H6</Literal>
+                    <Literal>H7</Literal>
+                </DataOneOf>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R81xADretftnczrn6M15uJ"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R85jKn2moTZDfXwScQaUir7"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R8AUWqpuUTs67KbKARndLwU"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R8UAmKXb6rYliPT3zxA8gHx"/>
+        <Class abbreviatedIRI="webprotege:RB4ipvCofAgGDYqYw0wkUDW"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R94TtkyM33MzL08vv6xlkOf"/>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R9CTZMyq59o2pL3eTUn5Nb9"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R9nEavYuPUhBjxZf0ge2lPT"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:RB4ipvCofAgGDYqYw0wkUDW"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:RBHzZM7M9OgL2ionBHe5byW"/>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:RCquE6rvt1jqjrMRnTITTvg"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:RDhwzMH9T2fzL2gkkwFGFLs"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:RKhEu716ODrF5LPDSl3qnq"/>
+        <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="webprotege:RkHH64q5uGIrxGQB0swIum"/>
+        <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Calathea"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FrostHardyPlant"/>
+        <ObjectHasValue>
+            <ObjectProperty abbreviatedIRI="webprotege:RClsVqPEmj6aqf4AwwAtGJd"/>
+            <NamedIndividual IRI="#TemperateClimate"/>
+        </ObjectHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GardenPlant"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+            <ObjectUnionOf>
+                <ObjectIntersectionOf>
+                    <ObjectHasValue>
+                        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+                        <NamedIndividual IRI="#Moderate"/>
+                    </ObjectHasValue>
+                    <ObjectHasValue>
+                        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+                        <NamedIndividual IRI="#Low"/>
+                    </ObjectHasValue>
+                </ObjectIntersectionOf>
+                <ObjectHasValue>
+                    <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+                    <NamedIndividual IRI="#Rare"/>
+                </ObjectHasValue>
+            </ObjectUnionOf>
+            <ObjectComplementOf>
+                <ObjectHasValue>
+                    <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+                    <NamedIndividual IRI="#cat1"/>
+                </ObjectHasValue>
+            </ObjectComplementOf>
+            <ObjectHasValue>
+                <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+                <NamedIndividual IRI="#Bright"/>
+            </ObjectHasValue>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#plantPrice"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:decimal"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8.00</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+        <ObjectHasValue>
+            <ObjectProperty abbreviatedIRI="webprotege:RDVO1u4PG0B2vsaJ2T5JdTV"/>
+            <NamedIndividual IRI="#Consumer1"/>
+        </ObjectHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+            <ObjectComplementOf>
+                <ObjectHasValue>
+                    <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+                    <NamedIndividual IRI="#dog1"/>
+                </ObjectHasValue>
+            </ObjectComplementOf>
+            <ObjectHasValue>
+                <ObjectProperty abbreviatedIRI="webprotege:RClsVqPEmj6aqf4AwwAtGJd"/>
+                <NamedIndividual IRI="#TemperateClimate"/>
+            </ObjectHasValue>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#plantPrice"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:decimal"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10.00</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+        <ObjectHasValue>
+            <ObjectProperty abbreviatedIRI="webprotege:RDVO1u4PG0B2vsaJ2T5JdTV"/>
+            <NamedIndividual IRI="#Consumer2"/>
+        </ObjectHasValue>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R8UAmKXb6rYliPT3zxA8gHx"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Calathea"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R9CTZMyq59o2pL3eTUn5Nb9"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R9CTZMyq59o2pL3eTUn5Nb9"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R85jKn2moTZDfXwScQaUir7"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R9CTZMyq59o2pL3eTUn5Nb9"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R81xADretftnczrn6M15uJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R9CTZMyq59o2pL3eTUn5Nb9"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCquE6rvt1jqjrMRnTITTvg"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GardenPlant"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R8AUWqpuUTs67KbKARndLwU"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R9nEavYuPUhBjxZf0ge2lPT"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RB4ipvCofAgGDYqYw0wkUDW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R9nEavYuPUhBjxZf0ge2lPT"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RB4ipvCofAgGDYqYw0wkUDW"/>
+        <NamedIndividual IRI="#AloeVera"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RRIdIyyfQGe9TomIidPYvV"/>
+        <NamedIndividual IRI="#AridClimate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:Rc7WJj6lQxtS7RnC4EWMZz"/>
+        <NamedIndividual IRI="#Beginner"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RBJdrvIkeJIYC0QgoaYHuHz"/>
+        <NamedIndividual IRI="#Bright"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+        <NamedIndividual IRI="#Consumer1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+        <NamedIndividual IRI="#Consumer2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+        <NamedIndividual IRI="#Consumer3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectComplementOf>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty abbreviatedIRI="webprotege:RlE4wIY1diC99b1arpPMf4"/>
+                <Class abbreviatedIRI="owl:Thing"/>
+            </ObjectSomeValuesFrom>
+        </ObjectComplementOf>
+        <NamedIndividual IRI="#Consumer3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RBJdrvIkeJIYC0QgoaYHuHz"/>
+        <NamedIndividual IRI="#Direct"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:Rc7WJj6lQxtS7RnC4EWMZz"/>
+        <NamedIndividual IRI="#Expert"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCtFqhjm0L4fLhO5vKvSVEo"/>
+        <NamedIndividual IRI="#Flower"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RDhwzMH9T2fzL2gkkwFGFLs"/>
+        <NamedIndividual IRI="#Frequent"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCrr3nIdQ2RzA71jgnPlT2o"/>
+        <NamedIndividual IRI="#HighHumidity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R93dj2cdES4mMwU6gCB4LSv"/>
+        <NamedIndividual IRI="#Indoor"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RB4ipvCofAgGDYqYw0wkUDW"/>
+        <NamedIndividual IRI="#JadePlant"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCtFqhjm0L4fLhO5vKvSVEo"/>
+        <NamedIndividual IRI="#Leaf"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RBJdrvIkeJIYC0QgoaYHuHz"/>
+        <NamedIndividual IRI="#Low"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCrr3nIdQ2RzA71jgnPlT2o"/>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RRIdIyyfQGe9TomIidPYvV"/>
+        <NamedIndividual IRI="#MediterraneanClimate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RBJdrvIkeJIYC0QgoaYHuHz"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCrr3nIdQ2RzA71jgnPlT2o"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RDhwzMH9T2fzL2gkkwFGFLs"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R93dj2cdES4mMwU6gCB4LSv"/>
+        <NamedIndividual IRI="#Outdoor"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RDhwzMH9T2fzL2gkkwFGFLs"/>
+        <NamedIndividual IRI="#Rare"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RRIdIyyfQGe9TomIidPYvV"/>
+        <NamedIndividual IRI="#TemperateClimate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RRIdIyyfQGe9TomIidPYvV"/>
+        <NamedIndividual IRI="#TropicalClimate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RkHH64q5uGIrxGQB0swIum"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R94TtkyM33MzL08vv6xlkOf"/>
+        <NamedIndividual IRI="#cat1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:R94TtkyM33MzL08vv6xlkOf"/>
+        <NamedIndividual IRI="#cat2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RBHzZM7M9OgL2ionBHe5byW"/>
+        <NamedIndividual IRI="#dog1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RBHzZM7M9OgL2ionBHe5byW"/>
+        <NamedIndividual IRI="#dog2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RCtFqhjm0L4fLhO5vKvSVEo"/>
+        <NamedIndividual IRI="#fruit"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="webprotege:RKhEu716ODrF5LPDSl3qnq"/>
+        <NamedIndividual IRI="#saponins"/>
+    </ClassAssertion>
+    <DifferentIndividuals>
+        <NamedIndividual IRI="#Consumer1"/>
+        <NamedIndividual IRI="#Consumer2"/>
+        <NamedIndividual IRI="#Consumer3"/>
+    </DifferentIndividuals>
+    <DifferentIndividuals>
+        <NamedIndividual IRI="#cat1"/>
+        <NamedIndividual IRI="#cat2"/>
+        <NamedIndividual IRI="#dog1"/>
+        <NamedIndividual IRI="#dog2"/>
+    </DifferentIndividuals>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <NamedIndividual IRI="#Frequent"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <NamedIndividual IRI="#HighHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <NamedIndividual IRI="#Low"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasToxic"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <NamedIndividual IRI="#HighHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasToxic"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <NamedIndividual IRI="#Frequent"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <NamedIndividual IRI="#HighHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <NamedIndividual IRI="#Low"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <NamedIndividual IRI="#Rare"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <NamedIndividual IRI="#Low"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasToxic"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#Frequent"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#fruit"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#Direct"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <NamedIndividual IRI="#Moderate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <NamedIndividual IRI="#Low"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#Frequent"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#Leaf"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#Direct"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#HighHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+        <NamedIndividual IRI="#Rare"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+        <NamedIndividual IRI="#Low"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#Rare"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#Leaf"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#Direct"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <NamedIndividual IRI="#Rare"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <NamedIndividual IRI="#Bright"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <NamedIndividual IRI="#Direct"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasToxic"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <NamedIndividual IRI="#saponins"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9sxG6SSpaGMxMboAyfRWgC"/>
+        <NamedIndividual IRI="#Consumer1"/>
+        <NamedIndividual IRI="#MediterraneanClimate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RCpC0UjxY58ZhRh679uZ9FL"/>
+        <NamedIndividual IRI="#Consumer1"/>
+        <NamedIndividual IRI="#Beginner"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RDxbKQFGYTZD7SVy3tn3Ixn"/>
+        <NamedIndividual IRI="#Consumer1"/>
+        <NamedIndividual IRI="#Bright"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RlE4wIY1diC99b1arpPMf4"/>
+        <NamedIndividual IRI="#Consumer1"/>
+        <NamedIndividual IRI="#cat1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9sxG6SSpaGMxMboAyfRWgC"/>
+        <NamedIndividual IRI="#Consumer2"/>
+        <NamedIndividual IRI="#TemperateClimate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RCpC0UjxY58ZhRh679uZ9FL"/>
+        <NamedIndividual IRI="#Consumer2"/>
+        <NamedIndividual IRI="#Expert"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RDxbKQFGYTZD7SVy3tn3Ixn"/>
+        <NamedIndividual IRI="#Consumer2"/>
+        <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RlE4wIY1diC99b1arpPMf4"/>
+        <NamedIndividual IRI="#Consumer2"/>
+        <NamedIndividual IRI="#dog1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9sxG6SSpaGMxMboAyfRWgC"/>
+        <NamedIndividual IRI="#Consumer3"/>
+        <NamedIndividual IRI="#MediterraneanClimate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RCpC0UjxY58ZhRh679uZ9FL"/>
+        <NamedIndividual IRI="#Consumer3"/>
+        <NamedIndividual IRI="#Beginner"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:RDxbKQFGYTZD7SVy3tn3Ixn"/>
+        <NamedIndividual IRI="#Consumer3"/>
+        <NamedIndividual IRI="#Bright"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#Rare"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#cat1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#cat2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#dog1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#dog2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#Bright"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#toleratesHumidity"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#LowHumidity"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+        <NamedIndividual IRI="#cat1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+        <NamedIndividual IRI="#cat2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+        <NamedIndividual IRI="#dog1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#calciumOxalate"/>
+        <NamedIndividual IRI="#dog2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#saponins"/>
+        <NamedIndividual IRI="#cat1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#saponins"/>
+        <NamedIndividual IRI="#cat2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#saponins"/>
+        <NamedIndividual IRI="#dog1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#harms"/>
+        <NamedIndividual IRI="#saponins"/>
+        <NamedIndividual IRI="#dog2"/>
+    </ObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#cat1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#cat2"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#dog1"/>
+    </NegativeObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#dog2"/>
+    </NegativeObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <Literal>Schlumbergera × buckleyi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <Literal>Christmas cactus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <Literal>H1b</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <Literal>Goeppertia ornata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <Literal>Calathea</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
+        <Literal>H1b</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <Literal>Spathiphyllum wallisii</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <Literal>Peace lily</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <Literal>H1b</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <Literal>Monstera deliciosa</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <Literal>Monstera</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">14.95</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9l4wcHl2zsjj3wQnmNOseT"/>
+        <Literal>H1b</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <Literal>Nephrolepis exaltata ‘Bostoniensis’</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <Literal>Boston Fern</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RBP509zexg8mB8WvFFB8pje"/>
+        <Literal>H1b</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <Literal>Epipremnum aureum</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <Literal>Pothos</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RCpkkuQxNSNeP7Sx0WjI6If"/>
+        <Literal>H1b</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <Literal>Chlorophytum comosum</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <Literal>Spider plant</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <Literal>H2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <Literal>Zamioculcas zamiifolia</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <Literal>ZZ plant</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDKF1mguk45Df4QIulk8Jc6"/>
+        <Literal>H1b</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <Literal>Phalaenopsis hybrids</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <Literal>Phalaenopsis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">9.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <Literal>H1a</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <Literal>Fragaria × ananassa</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <Literal>Strawberry</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.17</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <Literal>H6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <Literal>Chamaedorea elegans</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <Literal>Parlor palm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDxza9OB3ZHfHpswtETxgUL"/>
+        <Literal>H1a</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <Literal>Ocimum basilicum</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <Literal>Basil</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <Literal>H1c</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+        <Literal>Dracaena trifasciata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+        <Literal>Snake plant</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RWiyrqgN3AXdyihbcnxTaI"/>
+        <Literal>H1c</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <Literal>Salvia rosmarinus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <Literal>Rosemary</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <Literal>H4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <Literal>Aloe vera</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <Literal>AloeVera</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <Literal>H1c</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#budget"/>
+        <NamedIndividual IRI="#Consumer1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8.00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#budget"/>
+        <NamedIndividual IRI="#Consumer2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10.00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#budget"/>
+        <NamedIndividual IRI="#Consumer3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5.00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <Literal>Crassula ovata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <Literal>JadePlant</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#plantPrice"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4.49</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <Literal>H2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasKnownPlantAllergy"/>
+        <NamedIndividual IRI="#cat2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:R8YCnaqR1t2LqfsrIQpuoiC"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:R9sxG6SSpaGMxMboAyfRWgC"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:RClsVqPEmj6aqf4AwwAtGJd"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:RCpC0UjxY58ZhRh679uZ9FL"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:RDVO1u4PG0B2vsaJ2T5JdTV"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:RDxbKQFGYTZD7SVy3tn3Ixn"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:RY47xufPA7hbQ54qmuq2sR"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="webprotege:RlE4wIY1diC99b1arpPMf4"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+        <ObjectProperty IRI="#partOf"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:R8YCnaqR1t2LqfsrIQpuoiC"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:R9sxG6SSpaGMxMboAyfRWgC"/>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:RClsVqPEmj6aqf4AwwAtGJd"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:RCpC0UjxY58ZhRh679uZ9FL"/>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:RDVO1u4PG0B2vsaJ2T5JdTV"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:RDxbKQFGYTZD7SVy3tn3Ixn"/>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:RY47xufPA7hbQ54qmuq2sR"/>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="webprotege:RlE4wIY1diC99b1arpPMf4"/>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#harms"/>
+        <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasToxic"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#partOf"/>
+        <Class abbreviatedIRI="webprotege:RCtFqhjm0L4fLhO5vKvSVEo"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+        <Class abbreviatedIRI="webprotege:RDhwzMH9T2fzL2gkkwFGFLs"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+        <Class abbreviatedIRI="webprotege:RCtFqhjm0L4fLhO5vKvSVEo"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:R8YCnaqR1t2LqfsrIQpuoiC"/>
+        <Class abbreviatedIRI="webprotege:R93dj2cdES4mMwU6gCB4LSv"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+        <Class abbreviatedIRI="webprotege:RBJdrvIkeJIYC0QgoaYHuHz"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:R9sxG6SSpaGMxMboAyfRWgC"/>
+        <Class abbreviatedIRI="webprotege:RRIdIyyfQGe9TomIidPYvV"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:RClsVqPEmj6aqf4AwwAtGJd"/>
+        <Class abbreviatedIRI="webprotege:RRIdIyyfQGe9TomIidPYvV"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:RCpC0UjxY58ZhRh679uZ9FL"/>
+        <Class abbreviatedIRI="webprotege:Rc7WJj6lQxtS7RnC4EWMZz"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:RDVO1u4PG0B2vsaJ2T5JdTV"/>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:RDxbKQFGYTZD7SVy3tn3Ixn"/>
+        <Class abbreviatedIRI="webprotege:RBJdrvIkeJIYC0QgoaYHuHz"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="webprotege:RlE4wIY1diC99b1arpPMf4"/>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#harms"/>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasToxic"/>
+        <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#partOf"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </ObjectPropertyRange>
+    <SubObjectPropertyOf>
+        <ObjectPropertyChain>
+            <ObjectProperty IRI="#hasToxic"/>
+            <ObjectProperty IRI="#harms"/>
+        </ObjectPropertyChain>
+        <ObjectProperty abbreviatedIRI="webprotege:R95y9bn8e6rOOOiVWDWPPY2"/>
+    </SubObjectPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <FunctionalDataProperty>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#budget"/>
+        <Class abbreviatedIRI="webprotege:RCNc54oNGWWs9FPSJQaLw6g"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasKnownPlantAllergy"/>
+        <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#plantPrice"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="webprotege:R9jHTq0wRTS3FVEyZOJquCJ"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#budget"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasKnownPlantAllergy"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#plantPrice"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#temperatureTolerance"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R2gTWLR1ki5z3mOX6fGwXs</AbbreviatedIRI>
+        <Literal xml:lang="en">hasWaterNeed</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R81xADretftnczrn6M15uJ</AbbreviatedIRI>
+        <Literal xml:lang="en">SpiderPlant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R85jKn2moTZDfXwScQaUir7</AbbreviatedIRI>
+        <Literal xml:lang="en">Fern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R8AUWqpuUTs67KbKARndLwU</AbbreviatedIRI>
+        <Literal xml:lang="en">Palm</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R8EfL3rsAh2Ec2EzPtCdkZM</AbbreviatedIRI>
+        <Literal xml:lang="en">hasEdiblePart</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R8UAmKXb6rYliPT3zxA8gHx</AbbreviatedIRI>
+        <Literal xml:lang="en">Cactus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R8YCnaqR1t2LqfsrIQpuoiC</AbbreviatedIRI>
+        <Literal xml:lang="en">suitableFor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R93dj2cdES4mMwU6gCB4LSv</AbbreviatedIRI>
+        <Literal xml:lang="en">Environment</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R94TtkyM33MzL08vv6xlkOf</AbbreviatedIRI>
+        <Literal xml:lang="en">Cat</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R95y9bn8e6rOOOiVWDWPPY2</AbbreviatedIRI>
+        <Literal xml:lang="en">toxicTo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9Bb4Tojbl0gr3gGoLIE1QG</AbbreviatedIRI>
+        <Literal xml:lang="en">christmasCactus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9CTZMyq59o2pL3eTUn5Nb9</AbbreviatedIRI>
+        <Literal xml:lang="en">Aroid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9Ct8tDJqxw6XLIGEeKYwPP</AbbreviatedIRI>
+        <Literal xml:lang="en">requiresLight</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9NzfHKCthzpL4vfDBcNJfK</AbbreviatedIRI>
+        <Literal xml:lang="en">Calathea</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9QzjZmQchEHApS9z0cCCfW</AbbreviatedIRI>
+        <Literal xml:lang="en">scientificName</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9aq2hVmklhopXEWFJOc1Ip</AbbreviatedIRI>
+        <Literal xml:lang="en">PeaceLily</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9jHTq0wRTS3FVEyZOJquCJ</AbbreviatedIRI>
+        <Literal xml:lang="en">commonName</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9l4wcHl2zsjj3wQnmNOseT</AbbreviatedIRI>
+        <Literal xml:lang="en">Monstera</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9nEavYuPUhBjxZf0ge2lPT</AbbreviatedIRI>
+        <Literal xml:lang="en">Herb</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9sxG6SSpaGMxMboAyfRWgC</AbbreviatedIRI>
+        <Literal xml:lang="en">livesIn</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:R9v57o6i9tKq8GnlC1aCHd5</AbbreviatedIRI>
+        <Literal xml:lang="en">Plant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RB4ipvCofAgGDYqYw0wkUDW</AbbreviatedIRI>
+        <Literal xml:lang="en">Succulent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RBHzZM7M9OgL2ionBHe5byW</AbbreviatedIRI>
+        <Literal xml:lang="en">Dog</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RBJdrvIkeJIYC0QgoaYHuHz</AbbreviatedIRI>
+        <Literal xml:lang="en">LightLevel</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RBP509zexg8mB8WvFFB8pje</AbbreviatedIRI>
+        <Literal xml:lang="en">BostonFern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RBjXtKWFY6NYr2HSc0R8qb4</AbbreviatedIRI>
+        <Literal xml:lang="en">Animal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RCNc54oNGWWs9FPSJQaLw6g</AbbreviatedIRI>
+        <Literal xml:lang="en">Consumer</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RClsVqPEmj6aqf4AwwAtGJd</AbbreviatedIRI>
+        <Literal xml:lang="en">survivesIn</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RCpC0UjxY58ZhRh679uZ9FL</AbbreviatedIRI>
+        <Literal xml:lang="en">hasExperience</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RCpkkuQxNSNeP7Sx0WjI6If</AbbreviatedIRI>
+        <Literal xml:lang="en">Pothos</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RCquE6rvt1jqjrMRnTITTvg</AbbreviatedIRI>
+        <Literal xml:lang="en">Orchid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RCrr3nIdQ2RzA71jgnPlT2o</AbbreviatedIRI>
+        <Literal xml:lang="en">HumidityLevel</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RCtFqhjm0L4fLhO5vKvSVEo</AbbreviatedIRI>
+        <Literal xml:lang="en">PlantPart</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RD2yQhfArMuYHrgUfcVKagH</AbbreviatedIRI>
+        <Literal xml:lang="en">SpiderPlant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RDKF1mguk45Df4QIulk8Jc6</AbbreviatedIRI>
+        <Literal xml:lang="en">ZZplant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RDVO1u4PG0B2vsaJ2T5JdTV</AbbreviatedIRI>
+        <Literal xml:lang="en">recommendedFor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RDhb8RElrmgiDXW8DRIQO59</AbbreviatedIRI>
+        <Literal xml:lang="en">Phalaenopsis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RDhwzMH9T2fzL2gkkwFGFLs</AbbreviatedIRI>
+        <Literal xml:lang="en">WaterNeed</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RDwRHDZbaW1uOO5k7qFLfBx</AbbreviatedIRI>
+        <Literal xml:lang="en">Strawberry</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RDxbKQFGYTZD7SVy3tn3Ixn</AbbreviatedIRI>
+        <Literal xml:lang="en">hasRoomLight</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RDxza9OB3ZHfHpswtETxgUL</AbbreviatedIRI>
+        <Literal xml:lang="en">Parlor palm</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RKhEu716ODrF5LPDSl3qnq</AbbreviatedIRI>
+        <Literal xml:lang="en">Saponin</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RO7FEp9iCHn7V4Qp60aqBy</AbbreviatedIRI>
+        <Literal xml:lang="en">Basil</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RRIdIyyfQGe9TomIidPYvV</AbbreviatedIRI>
+        <Literal xml:lang="en">Climate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RWiyrqgN3AXdyihbcnxTaI</AbbreviatedIRI>
+        <Literal xml:lang="en">SnakePlant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RY47xufPA7hbQ54qmuq2sR</AbbreviatedIRI>
+        <Literal xml:lang="en">hasBudget</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:Rc7WJj6lQxtS7RnC4EWMZz</AbbreviatedIRI>
+        <Literal xml:lang="en">ExperienceLevel</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RkHH64q5uGIrxGQB0swIum</AbbreviatedIRI>
+        <Literal xml:lang="en">CalciumOxalate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RlE4wIY1diC99b1arpPMf4</AbbreviatedIRI>
+        <Literal xml:lang="en">ownsPet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:Rp5aCugTjMMRAazDh3lZlW</AbbreviatedIRI>
+        <Literal xml:lang="en">Rosemary</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>webprotege:RzldcUq3hLu5iaY8c3fB1Q</AbbreviatedIRI>
+        <Literal xml:lang="en">ToxicCompound</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AloeVera</IRI>
+        <Literal>AloeVera</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AridClimate</IRI>
+        <Literal>AridClimate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Beginner</IRI>
+        <Literal>Beginner</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Bright</IRI>
+        <Literal>Bright</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Calathea</IRI>
+        <Literal>Calathea</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Consumer1</IRI>
+        <Literal>Consumer1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Consumer2</IRI>
+        <Literal>Consumer2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Consumer3</IRI>
+        <Literal>Consumer3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Direct</IRI>
+        <Literal>Direct</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Expert</IRI>
+        <Literal>Expert</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Flower</IRI>
+        <Literal>flower</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Frequent</IRI>
+        <Literal>Frequent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FrostHardyPlant</IRI>
+        <Literal>FrostHardyPlant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GardenPlant</IRI>
+        <Literal>GardenPlant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#HighHumidity</IRI>
+        <Literal>HighHumidity</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Indoor</IRI>
+        <Literal>Indoor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#JadePlant</IRI>
+        <Literal>JadePlant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Leaf</IRI>
+        <Literal>leaf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Low</IRI>
+        <Literal>Low</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#LowHumidity</IRI>
+        <Literal>LowHumidity</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MediterraneanClimate</IRI>
+        <Literal>MediterraneanClimate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Medium</IRI>
+        <Literal>Medium</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MediumHumidity</IRI>
+        <Literal>MediumHumidity</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Moderate</IRI>
+        <Literal>Moderate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Outdoor</IRI>
+        <Literal>Outdoor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Rare</IRI>
+        <Literal>Rare</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TemperateClimate</IRI>
+        <Literal>TemperateClimate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TropicalClimate</IRI>
+        <Literal>TropicalClimate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#budget</IRI>
+        <Literal>budget</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#calciumOxalate</IRI>
+        <Literal>calciumOxalate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#cat1</IRI>
+        <Literal>cat1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#cat2</IRI>
+        <Literal>cat2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dog1</IRI>
+        <Literal>dog1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dog2</IRI>
+        <Literal>dog2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#fruit</IRI>
+        <Literal>fruit</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#harms</IRI>
+        <Literal>harms</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasKnownPlantAllergy</IRI>
+        <Literal>hasKnownPlantAllergy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasToxic</IRI>
+        <Literal>containsCompound</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#partOf</IRI>
+        <Literal>partOf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#plantPrice</IRI>
+        <Literal>plantPrice</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#saponins</IRI>
+        <Literal>saponins</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#temperatureTolerance</IRI>
+        <Literal>temperatureTolerance</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#toleratesHumidity</IRI>
+        <Literal>hasHumidityLevels</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
