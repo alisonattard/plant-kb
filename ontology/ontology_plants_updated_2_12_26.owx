@@ -83,7 +83,13 @@
         <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#BeginnerPlant"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#Calathea"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FloweringPlant"/>
     </Declaration>
     <Declaration>
         <Class IRI="#FrostHardyPlant"/>
@@ -129,6 +135,9 @@
     </Declaration>
     <Declaration>
         <ObjectProperty IRI="#harms"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPart"/>
     </Declaration>
     <Declaration>
         <ObjectProperty IRI="#hasToxic"/>
@@ -296,6 +305,38 @@
         <NamedIndividual IRI="#saponins"/>
     </Declaration>
     <EquivalentClasses>
+        <Class IRI="#BeginnerPlant"/>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+            <ObjectUnionOf>
+                <ObjectIntersectionOf>
+                    <ObjectHasValue>
+                        <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+                        <NamedIndividual IRI="#Moderate"/>
+                    </ObjectHasValue>
+                    <ObjectHasValue>
+                        <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
+                        <NamedIndividual IRI="#Low"/>
+                    </ObjectHasValue>
+                </ObjectIntersectionOf>
+                <ObjectHasValue>
+                    <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
+                    <NamedIndividual IRI="#Rare"/>
+                </ObjectHasValue>
+            </ObjectUnionOf>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#FloweringPlant"/>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+            <ObjectHasValue>
+                <ObjectProperty IRI="#hasPart"/>
+                <NamedIndividual IRI="#Flower"/>
+            </ObjectHasValue>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
         <Class IRI="#FrostHardyPlant"/>
         <ObjectIntersectionOf>
             <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
@@ -372,7 +413,15 @@
         <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#BeginnerPlant"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#Calathea"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FloweringPlant"/>
         <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
     </SubClassOf>
     <SubClassOf>
@@ -673,6 +722,11 @@
         <NamedIndividual IRI="#Medium"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
+        <NamedIndividual IRI="#Flower"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
         <NamedIndividual abbreviatedIRI="webprotege:R9Bb4Tojbl0gr3gGoLIE1QG"/>
         <NamedIndividual IRI="#MediumHumidity"/>
@@ -703,6 +757,11 @@
         <NamedIndividual IRI="#Low"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
+        <NamedIndividual IRI="#Flower"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
         <ObjectProperty IRI="#hasToxic"/>
         <NamedIndividual abbreviatedIRI="webprotege:R9aq2hVmklhopXEWFJOc1Ip"/>
         <NamedIndividual IRI="#calciumOxalate"/>
@@ -781,6 +840,11 @@
         <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
         <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
         <NamedIndividual IRI="#Medium"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
+        <NamedIndividual IRI="#Flower"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
@@ -818,6 +882,11 @@
         <NamedIndividual IRI="#Medium"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
+        <NamedIndividual IRI="#Flower"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
         <NamedIndividual abbreviatedIRI="webprotege:RDhb8RElrmgiDXW8DRIQO59"/>
         <NamedIndividual IRI="#MediumHumidity"/>
@@ -836,6 +905,11 @@
         <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
         <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
         <NamedIndividual IRI="#Direct"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RDwRHDZbaW1uOO5k7qFLfBx"/>
+        <NamedIndividual IRI="#Flower"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
@@ -871,6 +945,11 @@
         <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
         <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
         <NamedIndividual IRI="#Direct"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
+        <NamedIndividual IRI="#Flower"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
@@ -913,6 +992,11 @@
         <NamedIndividual IRI="#Direct"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
+        <NamedIndividual IRI="#Flower"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
         <NamedIndividual abbreviatedIRI="webprotege:Rp5aCugTjMMRAazDh3lZlW"/>
         <NamedIndividual IRI="#LowHumidity"/>
@@ -931,6 +1015,11 @@
         <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
         <NamedIndividual IRI="#AloeVera"/>
         <NamedIndividual IRI="#Direct"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual IRI="#AloeVera"/>
+        <NamedIndividual IRI="#Flower"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="#hasToxic"/>
@@ -1026,6 +1115,11 @@
         <ObjectProperty abbreviatedIRI="webprotege:R9Ct8tDJqxw6XLIGEeKYwPP"/>
         <NamedIndividual IRI="#JadePlant"/>
         <NamedIndividual IRI="#Bright"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPart"/>
+        <NamedIndividual IRI="#JadePlant"/>
+        <NamedIndividual IRI="#Flower"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
@@ -1644,6 +1738,9 @@
         <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
         <ObjectProperty IRI="#partOf"/>
     </InverseObjectProperties>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#hasPart"/>
+    </TransitiveObjectProperty>
     <ObjectPropertyDomain>
         <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
         <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
@@ -1695,6 +1792,10 @@
     <ObjectPropertyDomain>
         <ObjectProperty IRI="#harms"/>
         <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPart"/>
+        <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
         <ObjectProperty IRI="#hasToxic"/>
@@ -1753,6 +1854,10 @@
         <Class abbreviatedIRI="webprotege:RBjXtKWFY6NYr2HSc0R8qb4"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPart"/>
+        <Class abbreviatedIRI="webprotege:RCtFqhjm0L4fLhO5vKvSVEo"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
         <ObjectProperty IRI="#hasToxic"/>
         <Class abbreviatedIRI="webprotege:RzldcUq3hLu5iaY8c3fB1Q"/>
     </ObjectPropertyRange>
@@ -1760,6 +1865,12 @@
         <ObjectProperty IRI="#partOf"/>
         <Class abbreviatedIRI="webprotege:R9v57o6i9tKq8GnlC1aCHd5"/>
     </ObjectPropertyRange>
+    <SubObjectPropertyOf>
+        <ObjectPropertyChain>
+            <ObjectProperty IRI="#hasPart"/>
+        </ObjectPropertyChain>
+        <ObjectProperty abbreviatedIRI="webprotege:R8EfL3rsAh2Ec2EzPtCdkZM"/>
+    </SubObjectPropertyOf>
     <SubObjectPropertyOf>
         <ObjectPropertyChain>
             <ObjectProperty IRI="#hasToxic"/>
@@ -2098,6 +2209,11 @@
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BeginnerPlant</IRI>
+        <Literal>BeginnerPlant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#Bright</IRI>
         <Literal>Bright</Literal>
     </AnnotationAssertion>
@@ -2135,6 +2251,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#Flower</IRI>
         <Literal>flower</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FloweringPlant</IRI>
+        <Literal>FloweringPlant</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -2265,6 +2386,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#hasKnownPlantAllergy</IRI>
         <Literal>hasKnownPlantAllergy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasPart</IRI>
+        <Literal xml:lang="en">hasPart</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
