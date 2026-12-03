@@ -1,0 +1,1 @@
+cq15(P, C) :- flowering_plant(P), beginner_plant(P), pet_compatible(P, C).
