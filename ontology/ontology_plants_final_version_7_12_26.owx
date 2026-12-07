@@ -1393,7 +1393,7 @@
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
         <NamedIndividual abbreviatedIRI="webprotege:RD2yQhfArMuYHrgUfcVKagH"/>
-        <NamedIndividual IRI="#LowHumidity"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
         <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
@@ -1498,7 +1498,7 @@
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="#toleratesHumidity"/>
         <NamedIndividual abbreviatedIRI="webprotege:RO7FEp9iCHn7V4Qp60aqBy"/>
-        <NamedIndividual IRI="#HighHumidity"/>
+        <NamedIndividual IRI="#MediumHumidity"/>
     </ObjectPropertyAssertion>
     <ObjectPropertyAssertion>
         <ObjectProperty abbreviatedIRI="webprotege:R2gTWLR1ki5z3mOX6fGwXs"/>
@@ -1928,7 +1928,7 @@
     <DataPropertyAssertion>
         <DataProperty IRI="#temperatureTolerance"/>
         <NamedIndividual abbreviatedIRI="webprotege:R9NzfHKCthzpL4vfDBcNJfK"/>
-        <Literal>H1b</Literal>
+        <Literal>H1a</Literal>
     </DataPropertyAssertion>
     <DataPropertyAssertion>
         <DataProperty abbreviatedIRI="webprotege:R9QzjZmQchEHApS9z0cCCfW"/>
